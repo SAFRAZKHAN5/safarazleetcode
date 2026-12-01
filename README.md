@@ -141,4 +141,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
+## Database
+|  |
+| ------- |
+| [0585-investments-in-2016](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0585-investments-in-2016) |
 <!---LeetCode Topics End-->
