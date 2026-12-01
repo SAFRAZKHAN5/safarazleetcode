@@ -23,4 +23,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1447-simplified-fractions](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/1447-simplified-fractions) |
+## Stack
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0232-implement-queue-using-stacks) |
+## Design
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0232-implement-queue-using-stacks) |
+## Queue
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
