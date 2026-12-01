@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0347-top-k-frequent-elements) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1514-path-with-maximum-probability](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/1514-path-with-maximum-probability) |
 ## Hash Table
 |  |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0207-course-schedule) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1971-find-if-path-exists-in-graph](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Union-Find
 |  |
@@ -118,4 +120,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0207-course-schedule) |
+## Matrix
+|  |
+| ------- |
+| [1091-shortest-path-in-binary-matrix](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/1091-shortest-path-in-binary-matrix) |
 <!---LeetCode Topics End-->
