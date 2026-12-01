@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0347-top-k-frequent-elements) |
+| [1514-path-with-maximum-probability](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/1514-path-with-maximum-probability) |
 ## Hash Table
 |  |
 | ------- |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0347-top-k-frequent-elements) |
+| [1514-path-with-maximum-probability](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/1514-path-with-maximum-probability) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -95,5 +97,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [1514-path-with-maximum-probability](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/1514-path-with-maximum-probability) |
 | [1971-find-if-path-exists-in-graph](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/1971-find-if-path-exists-in-graph) |
+## Shortest Path
+|  |
+| ------- |
+| [1514-path-with-maximum-probability](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/1514-path-with-maximum-probability) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [1514-path-with-maximum-probability](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/1514-path-with-maximum-probability) |
 <!---LeetCode Topics End-->
