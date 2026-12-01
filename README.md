@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1447-simplified-fractions](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/1447-simplified-fractions) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Number Theory
 |  |
 | ------- |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0781-rabbits-in-forest](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0781-rabbits-in-forest) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1514-path-with-maximum-probability](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/1514-path-with-maximum-probability) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Hash Table
 |  |
 | ------- |
@@ -135,4 +137,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0781-rabbits-in-forest](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0781-rabbits-in-forest) |
+## Simulation
+|  |
+| ------- |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 <!---LeetCode Topics End-->
