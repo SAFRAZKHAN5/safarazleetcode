@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0781-rabbits-in-forest](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0781-rabbits-in-forest) |
 | [1447-simplified-fractions](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/1447-simplified-fractions) |
 ## String
 |  |
@@ -57,12 +58,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0347-top-k-frequent-elements) |
+| [0781-rabbits-in-forest](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0781-rabbits-in-forest) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1514-path-with-maximum-probability](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/1514-path-with-maximum-probability) |
 ## Hash Table
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0347-top-k-frequent-elements) |
+| [0781-rabbits-in-forest](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0781-rabbits-in-forest) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -124,4 +127,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1091-shortest-path-in-binary-matrix](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/1091-shortest-path-in-binary-matrix) |
+## Greedy
+|  |
+| ------- |
+| [0781-rabbits-in-forest](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0781-rabbits-in-forest) |
 <!---LeetCode Topics End-->
