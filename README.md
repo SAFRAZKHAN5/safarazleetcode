@@ -6,12 +6,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0012-integer-to-roman) |
 | [0060-permutation-sequence](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0060-permutation-sequence) |
 | [0781-rabbits-in-forest](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0781-rabbits-in-forest) |
 | [1447-simplified-fractions](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/1447-simplified-fractions) |
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0012-integer-to-roman) |
 | [0020-valid-parentheses](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0020-valid-parentheses) |
 | [1447-simplified-fractions](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/1447-simplified-fractions) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -75,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0012-integer-to-roman) |
 | [0347-top-k-frequent-elements](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0347-top-k-frequent-elements) |
 | [0781-rabbits-in-forest](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0781-rabbits-in-forest) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
