@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0060-permutation-sequence](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0060-permutation-sequence) |
 | [0781-rabbits-in-forest](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0781-rabbits-in-forest) |
 | [1447-simplified-fractions](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/1447-simplified-fractions) |
 ## String
@@ -145,4 +146,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0585-investments-in-2016](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0585-investments-in-2016) |
+## Recursion
+|  |
+| ------- |
+| [0060-permutation-sequence](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0060-permutation-sequence) |
 <!---LeetCode Topics End-->
