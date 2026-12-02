@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0020-valid-parentheses) |
 | [1447-simplified-fractions](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/1447-simplified-fractions) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Number Theory
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0020-valid-parentheses) |
 | [0232-implement-queue-using-stacks](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0232-implement-queue-using-stacks) |
 ## Design
 |  |
@@ -150,4 +152,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0060-permutation-sequence](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0060-permutation-sequence) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
