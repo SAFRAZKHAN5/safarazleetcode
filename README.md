@@ -45,11 +45,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0543-diameter-of-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0207-course-schedule](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0207-course-schedule) |
 | [0543-diameter-of-binary-tree](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0733-flood-fill](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0733-flood-fill) |
@@ -57,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0543-diameter-of-binary-tree) |
 ## DP on Trees
@@ -112,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0207-course-schedule](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0207-course-schedule) |
 | [0733-flood-fill](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0733-flood-fill) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/1091-shortest-path-in-binary-matrix) |
