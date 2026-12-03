@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0012-integer-to-roman) |
 | [0060-permutation-sequence](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0060-permutation-sequence) |
 | [0412-fizz-buzz](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0412-fizz-buzz) |
