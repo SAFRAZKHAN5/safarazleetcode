@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0012-integer-to-roman](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0012-integer-to-roman) |
 | [0060-permutation-sequence](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0060-permutation-sequence) |
+| [0412-fizz-buzz](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0412-fizz-buzz) |
 | [0781-rabbits-in-forest](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0781-rabbits-in-forest) |
 | [1447-simplified-fractions](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/1447-simplified-fractions) |
 ## String
@@ -15,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0012-integer-to-roman](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0012-integer-to-roman) |
 | [0020-valid-parentheses](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0020-valid-parentheses) |
+| [0412-fizz-buzz](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0412-fizz-buzz) |
 | [1447-simplified-fractions](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/1447-simplified-fractions) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Number Theory
@@ -160,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0412-fizz-buzz) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Database
