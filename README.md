@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0120-triangle](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0347-top-k-frequent-elements](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0347-top-k-frequent-elements) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0347-top-k-frequent-elements](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0347-top-k-frequent-elements) |
 ## Sorting
@@ -182,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/SAFRAZKHAN5/safarazleetcode/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 ## Doubly-Linked List
 |  |
